@@ -1,0 +1,8 @@
+# macOS 디렉토리 메타데이터 파일 무시
+.DS_Store
+
+# Ignore myvenv directory in CENTRAL_HACKATHON
+/CENTRAL_HACKATHON/myvenv/
+
+# Ignore myvenv directory in MINI_HACKATHON
+/MINI_HACKATHON/myvenv/
