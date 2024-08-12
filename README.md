@@ -1,2 +1,2 @@
 # HUFS_LION(멋쟁이사차처럼)
-![likelion.jpeg](LikeLion.jpeg)
+![멋쟁이사자처럼.jpeg](LikeLion.jpeg)
